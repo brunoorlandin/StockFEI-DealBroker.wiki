@@ -2,7 +2,7 @@
 * [Home][home]
 
 # Diagrama de Casos de uso
-* [Casos de uso][casouso]
+* [Diagrama][casouso]
 
 # Diagrama de Classes
 * [Diagrama de Classes][classes]
@@ -18,7 +18,7 @@
 
 [home]: https://github.com/brunoorlandin/StockFEI-DealBroker/wiki
 
-[casouso]: https://github.com/brunoorlandin/StockFEI-DealBroker/wiki
+[casouso]: https://github.com/brunoorlandin/StockFEI-DealBroker/wiki/Diagrama-de-Casos-de-uso
 
 [classes]: https://github.com/brunoorlandin/StockFEI-DealBroker/wiki
 
