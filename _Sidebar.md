@@ -3,6 +3,7 @@
 
 # Diagrama de Casos de uso
 * [Diagrama][casouso]
+* [UC001 - Definir preços de abertura][uc001]
 
 # Diagrama de Classes
 * [Diagrama de Classes][classes]
@@ -27,3 +28,5 @@
 [estado1]: https://github.com/brunoorlandin/StockFEI-DealBroker/wiki
 
 [ativ]: https://github.com/brunoorlandin/StockFEI-DealBroker/wiki
+
+[uc001]: https://github.com/brunoorlandin/StockFEI-DealBroker/wiki/UC001---Definir-pre%C3%A7os-de-abertura
