@@ -1,0 +1,1 @@
+![Diagrama de Casos de Uso](https://raw.githubusercontent.com/brunoorlandin/StockFEI-DealBroker/main/diagramaCasosDeUso.drawio.png)
