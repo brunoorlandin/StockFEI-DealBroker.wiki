@@ -1,39 +1,25 @@
 ### Atores
-Principal: Cliente<br>
-Secundário: Funcionário
+Market
 
 ### Sumário
-Processo de cadastro de um cliente no sistema que exige que o cliente informe seus dados e forneça fotos de seu documento de identidade. As fotos devem ser validadas por um funcionário.
+Processo de casar ordens de compra e ordens de venda com o mesmo valor e oficializar transação.
 
 ### Pós-Condições
-Cliente é cadastrado no sistema e uma conta com saldo é criada.
+Transação gerada com sucesso.
  
 ### Pré-Condições
-Cliente deve estar na página de cadastro e não pode já estar cadastrado.
+Ter uma ordem de compra(OC) e uma ordem de venda(OV) da mesma ação e com o mesmo valor.
 
 ##
 ### Fluxo Principal 
 
-1. Cliente inicia o processo de cadastro através da página de acesso.
-2. Sistema requisita informações do usuário.
-   - Nome completo
-   - Endereço
-   - CPF
-   - Telefone
-   - e-mail
-3. Cliente preenche os campos para sua identificação.
-4. Sistema confirma que esse cliente ainda não está cadastrado no sistema.
-5. Sistema requisita foto do documento de identidade.
-6. Usuário faz upload da foto.
-7. Sistema realiza upload de fotos para um servidor e pede por aprovação de um funcionário para prosseguir o cadastro.
-8. Funcionário valida e aprova as fotos.
-9. Sistema confirma o registro do usuário e informa ao usuário via e-mail que o cadastro foi bem sucedido.
-10. O cliente confirma que conclui o cadastro, encerrando o caso de uso.
+1. Market envia uma ordem
+2. Sistema verifica qual o tipo da ordem (OC ou OV)
+3. Sistema verifica se há uma ordem, do tipo oposto, da mesma ação e valor
+4. Sistema executa transação
+5. Sistema envia notificação para o Market, com o recibo da transação
 
 ##
 ### Fluxo de exceção
-4a. Sistema descobre que esse cliente já está registrado e não pode prosseguir com o cadastro.<br>
-4a2. Sistema mostra uma mensagem de erro, e o cliente retorna ao passo 1.
-
-8a. Funcionário não aprova a foto devido a ilegibilidade ou os dados não conferem<br>
-8a2. Sistema mostra uma mensagem de erro, e o cliente retorna ao passo 1.
+3a. Sistema verifica que não há uma ordem, do tipo oposto, da mesma ação e valor
+3b. Sistema guarda ordem no banco de dados para essas possam ser verificadas com ordens enviadas pelo Market posteriormente e retorna ao passo 1.
