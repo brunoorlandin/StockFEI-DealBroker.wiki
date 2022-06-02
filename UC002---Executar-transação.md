@@ -18,7 +18,8 @@ Ter uma ordem de compra(OC) e uma ordem de venda(OV) da mesma ação e com o mes
 2. Sistema verifica qual o tipo da ordem (OC ou OV)
 3. Sistema verifica se há uma ordem, do tipo oposto, da mesma ação e valor
 4. Sistema executa transação
-5. Sistema envia notificação para o Market, com o recibo da transação
+5. Sistema guarda transação no banco de dados, para que possa ser gerado o relatório de autoria
+6. Sistema envia notificação para o Market, com o recibo da transação
 
 ##
 ### Fluxo de exceção
