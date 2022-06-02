@@ -1,1 +1,1 @@
-![Diagrama de classes](https://raw.githubusercontent.com/brunoorlandin/StockFEI-DealBroker/main/diagramaClasses.png)
+![Diagrama de classes](https://raw.githubusercontent.com/brunoorlandin/StockFEI-DealBroker/main/diagramaClasses2.png)
