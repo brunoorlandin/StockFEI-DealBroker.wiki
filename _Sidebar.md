@@ -39,14 +39,14 @@
 
 [uc001]: https://github.com/brunoorlandin/StockFEI-DealBroker/wiki/UC001---Definir-pre%C3%A7os-de-abertura
 
-[uc002]: https://github.com/brunoorlandin/StockFEI-DealBroker/wiki/UC001---Definir-pre%C3%A7os-de-abertura
+[uc002]: https://github.com/brunoorlandin/StockFEI-DealBroker/wiki/UC002---Executar-transação
 
-[uc003]: https://github.com/brunoorlandin/StockFEI-DealBroker/wiki/UC001---Definir-pre%C3%A7os-de-abertura
+[uc003]: https://github.com/brunoorlandin/StockFEI-DealBroker/wiki/UC003---Disponibilizar-ações
 
-[uc004]: https://github.com/brunoorlandin/StockFEI-DealBroker/wiki/UC001---Definir-pre%C3%A7os-de-abertura
+[uc004]: https://github.com/brunoorlandin/StockFEI-DealBroker/wiki/UC004---Receber-OC-e-OV
 
-[uc005]: https://github.com/brunoorlandin/StockFEI-DealBroker/wiki/UC001---Definir-pre%C3%A7os-de-abertura
+[uc005]: https://github.com/brunoorlandin/StockFEI-DealBroker/wiki/UC005---Verificar-conta
 
-[uc006]: https://github.com/brunoorlandin/StockFEI-DealBroker/wiki/UC001---Definir-pre%C3%A7os-de-abertura
+[uc006]: https://github.com/brunoorlandin/StockFEI-DealBroker/wiki/UC006---Gerar-relatório-consolidado
 
-[uc007]: https://github.com/brunoorlandin/StockFEI-DealBroker/wiki/UC001---Definir-pre%C3%A7os-de-abertura
+[uc007]: https://github.com/brunoorlandin/StockFEI-DealBroker/wiki/UC007---Gerar-relatório-auditoria
