@@ -4,7 +4,7 @@
 # Diagrama de Casos de uso
 * [Diagrama][casouso]
 
-## Especificações dos casos de uso
+### Especificações dos casos de uso
 * [UC001 - Definir preços de abertura][uc001]
 * [UC002 - Executar transação][uc002]
 * [UC003 - Disponibilizar ações][uc003]
