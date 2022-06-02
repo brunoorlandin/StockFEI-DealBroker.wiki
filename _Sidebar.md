@@ -21,7 +21,7 @@
 
 [casouso]: https://github.com/brunoorlandin/StockFEI-DealBroker/wiki/Diagrama-de-Casos-de-uso
 
-[classes]: https://github.com/brunoorlandin/StockFEI-DealBroker/wiki
+[classes]: https://github.com/brunoorlandin/StockFEI-DealBroker/wiki/Diagrama-de-classes
 
 [seque1]: https://github.com/brunoorlandin/StockFEI-DealBroker/wiki
 
