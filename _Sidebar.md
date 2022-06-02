@@ -7,9 +7,9 @@
 ### Especificações dos casos de uso
 * [UC001 - Definir preços de abertura][uc001]
 * [UC002 - Executar transação][uc002]
-* [UC003 - Verificar conta][uc005]
-* [UC004 - Gerar relatório consolidado][uc006]
-* [UC005 - Gerar relatório auditoria][uc007]
+* [UC003 - Verificar conta][uc003]
+* [UC004 - Gerar relatório consolidado][uc004]
+* [UC005 - Gerar relatório auditoria][uc005]
 
 # Diagrama de Classes
 * [Diagrama de Classes][classes]
@@ -39,12 +39,8 @@
 
 [uc002]: https://github.com/brunoorlandin/StockFEI-DealBroker/wiki/UC002---Executar-transação
 
-[uc003]: https://github.com/brunoorlandin/StockFEI-DealBroker/wiki/UC003---Disponibilizar-ações
+[uc003]: https://github.com/brunoorlandin/StockFEI-DealBroker/wiki/UC003---Verificar-conta
 
-[uc004]: https://github.com/brunoorlandin/StockFEI-DealBroker/wiki/UC004---Receber-OC-e-OV
+[uc004]: https://github.com/brunoorlandin/StockFEI-DealBroker/wiki/UC004---Gerar-relatório-consolidado
 
-[uc005]: https://github.com/brunoorlandin/StockFEI-DealBroker/wiki/UC005---Verificar-conta
-
-[uc006]: https://github.com/brunoorlandin/StockFEI-DealBroker/wiki/UC006---Gerar-relatório-consolidado
-
-[uc007]: https://github.com/brunoorlandin/StockFEI-DealBroker/wiki/UC007---Gerar-relatório-auditoria
+[uc005]: https://github.com/brunoorlandin/StockFEI-DealBroker/wiki/UC005---Gerar-relatório-auditoria
