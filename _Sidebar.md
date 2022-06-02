@@ -7,11 +7,10 @@
 ### Especificações dos casos de uso
 * [UC001 - Definir preços de abertura][uc001]
 * [UC002 - Executar transação][uc002]
-* [UC003 - Disponibilizar ações][uc003]
-* [UC004 - Receber OC e OV][uc004]
-* [UC005 - Verificar conta][uc005]
-* [UC006 - Gerar relatório consolidado][uc006]
-* [UC007 - Gerar relatório auditoria][uc007]
+* [UC003 - Receber OC e OV][uc004]
+* [UC004 - Verificar conta][uc005]
+* [UC005 - Gerar relatório consolidado][uc006]
+* [UC006 - Gerar relatório auditoria][uc007]
 
 # Diagrama de Classes
 * [Diagrama de Classes][classes]
