@@ -26,7 +26,6 @@
 * [Ordem][estado2]
 * [Cliente][estado3]
 * [Acao][estado4]
-* [Relatorio][estado5]
 * [RelatorioAuditoria][estado6]
 * [RelatorioConsolidado][estado7]
 * [Pregao][estado8]
