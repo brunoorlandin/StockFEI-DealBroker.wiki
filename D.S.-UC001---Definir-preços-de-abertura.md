@@ -1,1 +1,1 @@
-D.S. UC001 - Definir preços de abertura
+![D.S. UC001 - Definir preços de abertura](https://raw.githubusercontent.com/brunoorlandin/StockFEI-DealBroker/main/D.S.UC001.png)
