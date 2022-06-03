@@ -22,7 +22,13 @@
 * [D.S. UC005 - Gerar relatório auditoria][seque5]
 
 # Diagramas de Estado
-* [Diagrama de Estado][estado1]
+* [Transacao][estado1]
+* [Ordem][estado2]
+* [Cliente][estado3]
+* [Acao][estado4]
+* [Relatorio][estado5]
+* [RelatorioAuditoria][estado6]
+* [RelatorioConsolidado][estado7]
 
 # Diagrama de Atividade
 * [Diagrama de Atividade][ativ]
@@ -44,7 +50,13 @@
 [seque5]: https://github.com/brunoorlandin/StockFEI-DealBroker/wiki/D.S.-UC005---Gerar-relatório-auditoria
 
 
-[estado1]: https://github.com/brunoorlandin/StockFEI-DealBroker/wiki
+[estado1]: https://github.com/brunoorlandin/StockFEI-DealBroker/wiki/D.E.-Transacao
+[estado2]: https://github.com/brunoorlandin/StockFEI-DealBroker/wiki/D.E.-Ordem
+[estado3]: https://github.com/brunoorlandin/StockFEI-DealBroker/wiki/D.E.-Cliente
+[estado4]: https://github.com/brunoorlandin/StockFEI-DealBroker/wiki/D.E.-Acao
+[estado5]: https://github.com/brunoorlandin/StockFEI-DealBroker/wiki/D.E.-Relatorio
+[estado6]: https://github.com/brunoorlandin/StockFEI-DealBroker/wiki/D.E.-RelatorioAuditoria
+[estado7]: https://github.com/brunoorlandin/StockFEI-DealBroker/wiki/D.E.-RelatorioConsolidado
 
 [ativ]: https://github.com/brunoorlandin/StockFEI-DealBroker/wiki
 
