@@ -29,6 +29,7 @@
 * [Relatorio][estado5]
 * [RelatorioAuditoria][estado6]
 * [RelatorioConsolidado][estado7]
+* [Pregao][estado8]
 
 # Diagrama de Atividade
 * [Diagrama de Atividade][ativ]
@@ -57,6 +58,7 @@
 [estado5]: https://github.com/brunoorlandin/StockFEI-DealBroker/wiki/D.E.-Relatorio
 [estado6]: https://github.com/brunoorlandin/StockFEI-DealBroker/wiki/D.E.-RelatorioAuditoria
 [estado7]: https://github.com/brunoorlandin/StockFEI-DealBroker/wiki/D.E.-RelatorioConsolidado
+[estado8]: https://github.com/brunoorlandin/StockFEI-DealBroker/wiki/D.E.-Pregao
 
 [ativ]: https://github.com/brunoorlandin/StockFEI-DealBroker/wiki
 
