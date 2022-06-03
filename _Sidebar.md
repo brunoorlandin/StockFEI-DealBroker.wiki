@@ -12,7 +12,7 @@
 * [UC005 - Gerar relatório auditoria][uc005]
 
 # Diagrama de Classes
-* [Diagrama de Classes][classes]
+* [Diagrama][classes]
 
 # Diagramas de Sequencia
 * [D.S. UC001 - Definir preços de abertura][seque1]
