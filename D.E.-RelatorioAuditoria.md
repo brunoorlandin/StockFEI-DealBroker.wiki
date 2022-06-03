@@ -1,1 +1,1 @@
-D.E. RelatorioAuditoria
+![D.E. RelatorioAuditoria](https://raw.githubusercontent.com/brunoorlandin/StockFEI-DealBroker/main/DE/DERelatorioConsolidado.png)
