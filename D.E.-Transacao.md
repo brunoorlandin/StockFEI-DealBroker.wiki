@@ -1,1 +1,1 @@
-D.E. Transacao
+![D.E. Transacao](https://raw.githubusercontent.com/brunoorlandin/StockFEI-DealBroker/main/DE/DETransacao.png)
