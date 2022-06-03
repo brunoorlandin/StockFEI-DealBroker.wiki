@@ -1,1 +1,1 @@
-D.E. Pregao
+![D.E. Pregao](https://raw.githubusercontent.com/brunoorlandin/StockFEI-DealBroker/main/DE/DEPregao.png)
