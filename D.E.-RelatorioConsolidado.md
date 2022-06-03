@@ -1,1 +1,1 @@
-D.E. RelatorioConsolidado
+![D.E. RelatorioConsolidado](https://raw.githubusercontent.com/brunoorlandin/StockFEI-DealBroker/main/DE/DEPregao.png)https://raw.githubusercontent.com/brunoorlandin/StockFEI-DealBroker/main/DE/DEPregao.png
