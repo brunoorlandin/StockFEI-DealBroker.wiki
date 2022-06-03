@@ -15,7 +15,11 @@
 * [Diagrama de Classes][classes]
 
 # Diagramas de Sequencia
-* [Diagramas de Sequencia][seque1]
+* [D.S. UC001 - Definir preços de abertura][seque1]
+* [D.S. UC002 - Executar transação][seque2]
+* [D.S. UC003 - Verificar conta][seque3]
+* [D.S. UC004 - Gerar relatório consolidado][seque4]
+* [D.S. UC005 - Gerar relatório auditoria][seque5]
 
 # Diagramas de Estado
 * [Diagrama de Estado][estado1]
@@ -29,7 +33,16 @@
 
 [classes]: https://github.com/brunoorlandin/StockFEI-DealBroker/wiki/Diagrama-de-classes
 
-[seque1]: https://github.com/brunoorlandin/StockFEI-DealBroker/wiki
+[seque1]: https://github.com/brunoorlandin/StockFEI-DealBroker/wiki/D.S.-UC001---Definir-preços-de-abertura
+
+[seque2]: https://github.com/brunoorlandin/StockFEI-DealBroker/wiki/D.S.-UC002---Executar-transação
+
+[seque3]: https://github.com/brunoorlandin/StockFEI-DealBroker/wiki/D.S.-UC003---Verificar-conta
+
+[seque4]: https://github.com/brunoorlandin/StockFEI-DealBroker/wiki/D.S.-UC004---Gerar-relatório-consolidado
+
+[seque5]: https://github.com/brunoorlandin/StockFEI-DealBroker/wiki/D.S.-UC005---Gerar-relatório-auditoria
+
 
 [estado1]: https://github.com/brunoorlandin/StockFEI-DealBroker/wiki
 
