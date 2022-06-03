@@ -1,1 +1,1 @@
-D.S. UC004 - Gerar relatório consolidado
+![D.S. UC004 - Gerar relatório consolidado](https://raw.githubusercontent.com/brunoorlandin/StockFEI-DealBroker/main/D.S.UC004.png)
