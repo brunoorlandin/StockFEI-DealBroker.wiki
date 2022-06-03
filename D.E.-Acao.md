@@ -1,1 +1,1 @@
-D.E. Acao
+![D.E. Acao](https://raw.githubusercontent.com/brunoorlandin/StockFEI-DealBroker/main/DE/DEAcao.png)
